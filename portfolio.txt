@@ -1,0 +1,5 @@
+STOCK PORTFOLIO REPORT
+======================
+MSFT | Quantity: 5 | Price: $400 | Total: $2000
+
+Total Investment: $2000
